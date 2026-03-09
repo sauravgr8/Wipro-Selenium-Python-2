@@ -1,0 +1,15 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# requirements.txt – PHP Travels Flight Booking Test Automation
+# ─────────────────────────────────────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+
+# Selenium WebDriver
+selenium>=4.18.1
+
+# Pytest + plugins
+pytest>=8.0.0
+pytest-html>=4.1.1
+pytest-metadata>=3.1.1
+
+# Utility
+webdriver-manager>=4.0.1
